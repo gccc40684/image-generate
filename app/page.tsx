@@ -170,7 +170,7 @@ export default function Home() {
               </div>
               
               {/* 主标题 */}
-              <h1 className="text-7xl md:text-9xl lg:text-[12rem] font-black mb-12 leading-[1.1] tracking-wide">
+              <h1 className="text-6xl md:text-8xl lg:text-9xl font-black mb-12 leading-[1.1] tracking-wide">
                 <span className="bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-400 bg-clip-text text-transparent">
                   重塑你的
                 </span>
@@ -181,7 +181,7 @@ export default function Home() {
               </h1>
               
               {/* 副标题 */}
-              <p className="text-3xl md:text-4xl text-gray-300 mb-16 max-w-5xl mx-auto leading-relaxed font-light">
+              <p className="text-xl md:text-2xl text-gray-300 mb-16 max-w-5xl mx-auto leading-relaxed font-light">
                 基于先进AI技术的一站式图像处理平台。
                 <br />
                 智能压缩、精准抠图、深度识别、创意生图，让每一张图片都焕发独特魅力。
@@ -191,10 +191,10 @@ export default function Home() {
               <div className="flex flex-col sm:flex-row gap-8 justify-center items-center mb-24">
                 <Link 
                   href="/generate"
-                  className="group relative px-16 py-6 bg-gradient-to-r from-cyan-500 to-purple-500 rounded-3xl font-black text-2xl hover:shadow-2xl hover:shadow-cyan-500/50 transition-all duration-300 transform hover:scale-105"
+                  className="group relative px-16 py-6 bg-gradient-to-r from-cyan-500 to-purple-500 rounded-3xl font-black text-xl md:text-2xl hover:shadow-2xl hover:shadow-cyan-500/50 transition-all duration-300 transform hover:scale-105"
                 >
                   <span className="relative z-10 flex items-center space-x-4">
-                    <span className="text-3xl">✨</span>
+                    <span className="text-2xl md:text-3xl">✨</span>
                     <span>立即创作</span>
                   </span>
                   <div className="absolute inset-0 bg-gradient-to-r from-purple-500 to-cyan-500 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
@@ -202,7 +202,7 @@ export default function Home() {
                 
                 <Link 
                   href="#features"
-                  className="px-16 py-6 border-2 border-white/20 rounded-3xl font-black text-2xl hover:bg-white/10 hover:border-white/40 transition-all duration-300 backdrop-blur-sm"
+                  className="px-16 py-6 border-2 border-white/20 rounded-3xl font-black text-xl md:text-2xl hover:bg-white/10 hover:border-white/40 transition-all duration-300 backdrop-blur-sm"
                 >
                   探索功能
                 </Link>
@@ -218,7 +218,7 @@ export default function Home() {
               {stats.map((stat, index) => (
                 <div key={index} className="text-center group">
                   <div className="mb-6">
-                    <div className="text-6xl md:text-8xl font-black bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent group-hover:scale-110 transition-transform duration-300">
+                    <div className="text-5xl md:text-7xl font-black bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent group-hover:scale-110 transition-transform duration-300">
                       {stat.number}
                     </div>
                   </div>
@@ -234,7 +234,7 @@ export default function Home() {
         <section id="features" className="py-24">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <div className="text-center mb-20">
-              <h2 className="text-6xl md:text-8xl font-black mb-8 leading-tight">
+              <h2 className="text-5xl md:text-7xl font-black mb-8 leading-tight">
                 <span className="bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
                   AI驱动的
                 </span>
@@ -256,17 +256,17 @@ export default function Home() {
                   className="group relative p-10 bg-gradient-to-br from-gray-900/50 to-gray-800/30 rounded-3xl border border-white/10 hover:border-white/20 transition-all duration-300 backdrop-blur-sm hover:scale-105 hover:shadow-2xl hover:shadow-cyan-500/10"
                 >
                   <div className="flex items-start space-x-8">
-                    <div className={`w-20 h-20 bg-gradient-to-br ${feature.gradient} rounded-3xl flex items-center justify-center text-3xl group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
+                    <div className={`w-16 h-16 md:w-20 md:h-20 bg-gradient-to-br ${feature.gradient} rounded-3xl flex items-center justify-center text-2xl md:text-3xl group-hover:scale-110 transition-transform duration-300 shadow-lg`}>
                       {feature.icon}
                     </div>
                     <div className="flex-1">
                       <h3 className="text-3xl font-bold text-white mb-4 group-hover:text-cyan-400 transition-colors duration-300">
                         {feature.title}
                       </h3>
-                      <p className="text-gray-300 leading-relaxed mb-6 text-lg">
+                      <p className="text-gray-300 leading-relaxed mb-6 text-base md:text-lg">
                         {feature.description}
                       </p>
-                      <div className="flex items-center text-cyan-400 font-bold text-lg group-hover:text-cyan-300 transition-colors duration-300">
+                      <div className="flex items-center text-cyan-400 font-bold text-base md:text-lg group-hover:text-cyan-300 transition-colors duration-300">
                         <span>立即体验</span>
                         <svg className="w-6 h-6 ml-3 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
@@ -285,7 +285,7 @@ export default function Home() {
         <section className="py-32">
           <div className="max-w-7xl mx-auto px-6 lg:px-8 text-center">
             <div className="bg-gradient-to-br from-gray-900/50 to-gray-800/30 rounded-3xl p-20 border border-white/10 backdrop-blur-sm">
-              <h2 className="text-6xl md:text-8xl font-black mb-8 leading-tight">
+              <h2 className="text-5xl md:text-7xl font-black mb-8 leading-tight">
                 <span className="bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
                   准备好开始了吗？
                 </span>
@@ -297,7 +297,7 @@ export default function Home() {
               </p>
               <Link 
                 href="/generate"
-                className="inline-flex items-center space-x-4 px-16 py-6 bg-gradient-to-r from-cyan-500 to-purple-500 rounded-3xl font-black text-2xl hover:shadow-2xl hover:shadow-cyan-500/50 transition-all duration-300 transform hover:scale-105"
+                className="inline-flex items-center space-x-4 px-16 py-6 bg-gradient-to-r from-cyan-500 to-purple-500 rounded-3xl font-black text-xl md:text-2xl hover:shadow-2xl hover:shadow-cyan-500/50 transition-all duration-300 transform hover:scale-105"
               >
                 <span className="text-3xl">✨</span>
                 <span>免费开始创作</span>

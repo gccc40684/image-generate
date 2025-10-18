@@ -232,12 +232,12 @@ export default function RemoveBgPage() {
                 </span>
               </span>
             </div>
-            <h1 className="text-6xl md:text-8xl font-black mb-8 leading-tight">
+            <h1 className="text-5xl md:text-7xl font-black mb-8 leading-tight">
               <span className="bg-gradient-to-r from-green-400 via-emerald-400 to-teal-400 bg-clip-text text-transparent">
                 AI智能抠图
               </span>
             </h1>
-            <p className="text-2xl text-gray-300 max-w-5xl mx-auto leading-relaxed">
+            <p className="text-xl md:text-2xl text-gray-300 max-w-5xl mx-auto leading-relaxed">
               基于深度学习的图像分割技术，智能识别人物、物体边缘，一键去除背景，
               <br />
               支持多种背景替换选项。
@@ -277,7 +277,7 @@ export default function RemoveBgPage() {
                         ✂️
                       </div>
                       <div>
-                        <p className="text-lg font-semibold text-white mb-2">
+                        <p className="text-base md:text-lg font-semibold text-white mb-2">
                           拖拽图片到此处
                         </p>
                         <p className="text-gray-400 mb-4">或点击选择文件</p>
@@ -320,7 +320,7 @@ export default function RemoveBgPage() {
                           : 'border-gray-600 hover:border-gray-500'
                       }`}
                     >
-                      <div className={`w-8 h-8 bg-gradient-to-br ${mode.gradient} rounded-lg flex items-center justify-center mx-auto mb-2 text-lg`}>
+                      <div className={`w-6 h-6 md:w-8 md:h-8 bg-gradient-to-br ${mode.gradient} rounded-lg flex items-center justify-center mx-auto mb-2 text-sm md:text-lg`}>
                         {mode.icon}
                       </div>
                       <p className="text-sm font-semibold text-white mb-1">{mode.name}</p>
@@ -413,7 +413,7 @@ export default function RemoveBgPage() {
                         </div>
                       ) : (
                         <div className="text-center space-y-2">
-                          <div className="w-12 h-12 bg-gray-600 rounded-lg flex items-center justify-center mx-auto text-xl">
+                          <div className="w-10 h-10 md:w-12 md:h-12 bg-gray-600 rounded-lg flex items-center justify-center mx-auto text-lg md:text-xl">
                             ✨
                           </div>
                           <p className="text-sm text-gray-400">处理结果</p>
@@ -450,12 +450,12 @@ export default function RemoveBgPage() {
           {/* 技术优势 */}
           <div className="bg-gradient-to-br from-gray-900/50 to-gray-800/30 rounded-3xl p-12 border border-white/10 backdrop-blur-sm">
             <div className="text-center mb-12">
-              <h2 className="text-5xl md:text-6xl font-black mb-6">
+              <h2 className="text-4xl md:text-5xl font-black mb-6">
                 <span className="bg-gradient-to-r from-green-400 to-emerald-400 bg-clip-text text-transparent">
                   技术优势
                 </span>
               </h2>
-              <p className="text-2xl text-gray-300">
+              <p className="text-lg md:text-xl text-gray-300">
                 基于最先进的深度学习技术，为您提供专业级的抠图服务
               </p>
             </div>
@@ -465,8 +465,8 @@ export default function RemoveBgPage() {
                 <div className="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-500 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl group-hover:scale-110 transition-transform duration-300">
                   🧠
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-4">智能识别</h3>
-                <p className="text-gray-300 leading-relaxed text-lg">
+                <h3 className="text-xl md:text-2xl font-bold text-white mb-4">智能识别</h3>
+                <p className="text-gray-300 leading-relaxed text-base md:text-lg">
                   基于深度学习的图像分割技术，自动识别主体边缘，精确到像素级别
                 </p>
               </div>
@@ -475,8 +475,8 @@ export default function RemoveBgPage() {
                 <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl group-hover:scale-110 transition-transform duration-300">
                   ⚡
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-4">极速处理</h3>
-                <p className="text-gray-300 leading-relaxed text-lg">
+                <h3 className="text-xl md:text-2xl font-bold text-white mb-4">极速处理</h3>
+                <p className="text-gray-300 leading-relaxed text-base md:text-lg">
                   GPU加速处理，3秒内完成复杂抠图，支持批量处理，大幅提升工作效率
                 </p>
               </div>
@@ -485,8 +485,8 @@ export default function RemoveBgPage() {
                 <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl group-hover:scale-110 transition-transform duration-300">
                   🎯
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-4">专业模式</h3>
-                <p className="text-gray-300 leading-relaxed text-lg">
+                <h3 className="text-xl md:text-2xl font-bold text-white mb-4">专业模式</h3>
+                <p className="text-gray-300 leading-relaxed text-base md:text-lg">
                   针对不同场景优化，支持人物、商品、汽车等专业模式，效果更精准
                 </p>
               </div>

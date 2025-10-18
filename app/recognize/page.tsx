@@ -300,12 +300,12 @@ export default function RecognizePage() {
                 </span>
               </span>
             </div>
-            <h1 className="text-6xl md:text-8xl font-black mb-8 leading-tight">
+            <h1 className="text-5xl md:text-7xl font-black mb-8 leading-tight">
               <span className="bg-gradient-to-r from-purple-400 via-pink-400 to-blue-400 bg-clip-text text-transparent">
                 AI图像识别
               </span>
             </h1>
-            <p className="text-2xl text-gray-300 max-w-5xl mx-auto leading-relaxed">
+            <p className="text-xl md:text-2xl text-gray-300 max-w-5xl mx-auto leading-relaxed">
               集成最先进的计算机视觉技术，支持物体检测、文字识别、人脸分析等多种功能，
               <br />
               准确率高达99%以上。
@@ -327,7 +327,7 @@ export default function RecognizePage() {
                   }`}
                 >
                   <div className="text-center space-y-4">
-                    <div className={`w-16 h-16 bg-gradient-to-br ${type.gradient} rounded-2xl flex items-center justify-center mx-auto text-3xl`}>
+                    <div className={`w-12 h-12 md:w-16 md:h-16 bg-gradient-to-br ${type.gradient} rounded-2xl flex items-center justify-center mx-auto text-2xl md:text-3xl`}>
                       {type.icon}
                     </div>
                     <div>
@@ -385,7 +385,7 @@ export default function RecognizePage() {
                         📷
                       </div>
                       <div>
-                        <p className="text-lg font-semibold text-white mb-2">
+                        <p className="text-base md:text-lg font-semibold text-white mb-2">
                           拖拽图片到此处
                         </p>
                         <p className="text-gray-400 mb-4">或点击选择文件</p>
@@ -493,7 +493,7 @@ export default function RecognizePage() {
                       <div className="w-16 h-16 bg-gradient-to-br from-gray-600 to-gray-700 rounded-2xl flex items-center justify-center mx-auto text-2xl">
                         🔍
                       </div>
-                      <p className="text-lg font-semibold text-white">识别结果将在这里显示</p>
+                      <p className="text-base md:text-lg font-semibold text-white">识别结果将在这里显示</p>
                       <p className="text-gray-400">上传图片并点击识别按钮开始分析</p>
                     </div>
                   )}
@@ -514,12 +514,12 @@ export default function RecognizePage() {
           {/* 技术特色 */}
           <div className="bg-gradient-to-br from-gray-900/50 to-gray-800/30 rounded-3xl p-12 border border-white/10 backdrop-blur-sm">
             <div className="text-center mb-12">
-              <h2 className="text-5xl md:text-6xl font-black mb-6">
+              <h2 className="text-4xl md:text-5xl font-black mb-6">
                 <span className="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
                   技术特色
                 </span>
               </h2>
-              <p className="text-2xl text-gray-300">
+              <p className="text-lg md:text-xl text-gray-300">
                 基于最先进的AI技术，为您提供专业级的图像识别服务
               </p>
             </div>
@@ -529,8 +529,8 @@ export default function RecognizePage() {
                 <div className="w-16 h-16 bg-gradient-to-br from-purple-500 to-pink-500 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl group-hover:scale-110 transition-transform duration-300">
                   🧠
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-4">深度学习</h3>
-                <p className="text-gray-300 leading-relaxed text-lg">
+                <h3 className="text-xl md:text-2xl font-bold text-white mb-4">深度学习</h3>
+                <p className="text-gray-300 leading-relaxed text-base md:text-lg">
                   基于CNN和Transformer架构，识别准确率99.2%
                 </p>
               </div>
@@ -539,8 +539,8 @@ export default function RecognizePage() {
                 <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl group-hover:scale-110 transition-transform duration-300">
                   ⚡
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-4">极速响应</h3>
-                <p className="text-gray-300 leading-relaxed text-lg">
+                <h3 className="text-xl md:text-2xl font-bold text-white mb-4">极速响应</h3>
+                <p className="text-gray-300 leading-relaxed text-base md:text-lg">
                   GPU加速处理，毫秒级识别响应
                 </p>
               </div>

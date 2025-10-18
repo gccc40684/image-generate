@@ -213,12 +213,12 @@ export default function GeneratePage() {
                 </span>
               </span>
             </div>
-            <h1 className="text-6xl md:text-8xl font-black mb-8 leading-tight">
+            <h1 className="text-5xl md:text-7xl font-black mb-8 leading-tight">
               <span className="bg-gradient-to-r from-orange-400 via-red-400 to-pink-400 bg-clip-text text-transparent">
                 AI智能生图
               </span>
             </h1>
-            <p className="text-2xl text-gray-300 max-w-5xl mx-auto leading-relaxed">
+            <p className="text-xl md:text-2xl text-gray-300 max-w-5xl mx-auto leading-relaxed">
               将文字描述转化为视觉作品，基于先进的生成式AI模型，
               <br />
               支持多种艺术风格，让创意无限可能。
@@ -297,7 +297,7 @@ export default function GeneratePage() {
                           : 'border-gray-600 hover:border-gray-500'
                       }`}
                     >
-                      <div className={`w-8 h-8 bg-gradient-to-br ${style.gradient} rounded-lg flex items-center justify-center mx-auto mb-2 text-lg`}>
+                      <div className={`w-6 h-6 md:w-8 md:h-8 bg-gradient-to-br ${style.gradient} rounded-lg flex items-center justify-center mx-auto mb-2 text-sm md:text-lg`}>
                         {style.icon}
                       </div>
                       <p className="text-sm font-semibold text-white mb-1">{style.name}</p>
@@ -309,7 +309,7 @@ export default function GeneratePage() {
 
               {/* 图片尺寸 */}
               <div className="bg-gradient-to-br from-gray-900/50 to-gray-800/30 rounded-3xl p-8 border border-white/10 backdrop-blur-sm">
-                <h3 className="text-2xl font-bold text-white mb-8">图片尺寸</h3>
+                <h3 className="text-xl md:text-2xl font-bold text-white mb-8">图片尺寸</h3>
                 
                 <div className="space-y-3">
                   {imageSizes.map((size) => (
@@ -342,7 +342,7 @@ export default function GeneratePage() {
               <button
                 onClick={handleGenerate}
                 disabled={!prompt.trim() || isGenerating}
-                className="w-full px-8 py-4 bg-gradient-to-r from-orange-500 to-red-500 rounded-xl font-bold text-lg hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full px-8 py-4 bg-gradient-to-r from-orange-500 to-red-500 rounded-xl font-bold text-base md:text-lg hover:shadow-lg hover:shadow-orange-500/25 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {isGenerating ? (
                   <div className="flex items-center justify-center space-x-3">
@@ -372,7 +372,7 @@ export default function GeneratePage() {
                         ❌
                       </div>
                       <div>
-                        <p className="text-2xl font-bold text-white mb-2">生成失败</p>
+                        <p className="text-xl md:text-2xl font-bold text-white mb-2">生成失败</p>
                         <p className="text-red-400 mb-4">{error}</p>
                         <button
                           onClick={() => setError(null)}
@@ -386,7 +386,7 @@ export default function GeneratePage() {
                     <div className="text-center space-y-6">
                       <div className="w-20 h-20 border-4 border-orange-400 border-t-transparent rounded-full animate-spin mx-auto"></div>
                       <div>
-                        <p className="text-2xl font-bold text-white mb-2">AI正在创作中...</p>
+                        <p className="text-xl md:text-2xl font-bold text-white mb-2">AI正在创作中...</p>
                         <p className="text-gray-400">请稍候，这通常需要几秒钟</p>
                       </div>
                       <div className="w-full max-w-md mx-auto">
@@ -416,7 +416,7 @@ export default function GeneratePage() {
                       )}
                       <div className="text-center space-y-4">
                         <div>
-                          <p className="text-2xl font-bold text-white mb-2">创作完成！</p>
+                          <p className="text-xl md:text-2xl font-bold text-white mb-2">创作完成！</p>
                           <p className="text-gray-400">您的AI艺术作品已生成</p>
                         </div>
                         <div className="flex justify-center space-x-4">
@@ -445,11 +445,11 @@ export default function GeneratePage() {
                     </div>
                   ) : (
                     <div className="text-center space-y-6">
-                      <div className="w-24 h-24 bg-gradient-to-br from-gray-600 to-gray-700 rounded-3xl flex items-center justify-center mx-auto text-4xl">
+                      <div className="w-20 h-20 md:w-24 md:h-24 bg-gradient-to-br from-gray-600 to-gray-700 rounded-3xl flex items-center justify-center mx-auto text-3xl md:text-4xl">
                         🎨
                       </div>
                       <div>
-                        <p className="text-2xl font-bold text-white mb-2">生成的图片将在此处显示</p>
+                        <p className="text-xl md:text-2xl font-bold text-white mb-2">生成的图片将在此处显示</p>
                         <p className="text-gray-400">请输入描述并点击生成按钮</p>
                       </div>
                     </div>
@@ -461,7 +461,7 @@ export default function GeneratePage() {
 
           {/* 创作技巧 */}
           <div className="mt-16 bg-gradient-to-br from-gray-900/50 to-gray-800/30 rounded-3xl p-8 border border-white/10 backdrop-blur-sm">
-            <h3 className="text-3xl font-bold text-white mb-8 flex items-center space-x-4">
+            <h3 className="text-2xl md:text-3xl font-bold text-white mb-8 flex items-center space-x-4">
               <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-xl flex items-center justify-center text-xl">
                 💡
               </div>
@@ -470,20 +470,20 @@ export default function GeneratePage() {
             
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="space-y-3">
-                <h4 className="text-xl font-bold text-white">详细描述</h4>
-                <p className="text-gray-300 leading-relaxed text-lg">
+                <h4 className="text-lg md:text-xl font-bold text-white">详细描述</h4>
+                <p className="text-gray-300 leading-relaxed text-base md:text-lg">
                   描述要具体详细，包含主体、场景、光线、色彩等要素，越详细越能生成理想的作品
                 </p>
               </div>
               <div className="space-y-3">
-                <h4 className="text-xl font-bold text-white">风格选择</h4>
-                <p className="text-gray-300 leading-relaxed text-lg">
+                <h4 className="text-lg md:text-xl font-bold text-white">风格选择</h4>
+                <p className="text-gray-300 leading-relaxed text-base md:text-lg">
                   尝试不同的艺术风格，可以获得完全不同的视觉效果，每种风格都有独特的魅力
                 </p>
               </div>
               <div className="space-y-3">
-                <h4 className="text-xl font-bold text-white">质量优化</h4>
-                <p className="text-gray-300 leading-relaxed text-lg">
+                <h4 className="text-lg md:text-xl font-bold text-white">质量优化</h4>
+                <p className="text-gray-300 leading-relaxed text-base md:text-lg">
                   高质量的描述有助于生成更精美的图片作品，建议使用专业术语和艺术词汇
                 </p>
               </div>
