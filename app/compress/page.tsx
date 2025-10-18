@@ -247,10 +247,10 @@ export default function CompressPage() {
                 <div className="absolute inset-0 bg-gradient-to-br from-cyan-400 via-blue-500 to-purple-600 rounded-xl blur-lg opacity-50 group-hover:opacity-75 transition-opacity duration-300" />
               </div>
               <div>
-                <h1 className="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
+                <h1 className="text-xl md:text-2xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent">
                   PixelAI
                 </h1>
-                <p className="text-sm text-gray-400">智能图像处理平台</p>
+                <p className="text-xs md:text-sm text-gray-400">智能图像处理平台</p>
               </div>
             </Link>
             
@@ -280,12 +280,12 @@ export default function CompressPage() {
                 </span>
               </span>
             </div>
-            <h1 className="text-6xl md:text-8xl font-black mb-8 leading-tight">
+            <h1 className="text-4xl md:text-6xl font-black mb-6 leading-tight">
               <span className="bg-gradient-to-r from-blue-400 via-cyan-400 to-teal-400 bg-clip-text text-transparent">
                 智能图片压缩
               </span>
             </h1>
-            <p className="text-2xl text-gray-300 max-w-5xl mx-auto leading-relaxed">
+            <p className="text-lg md:text-xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
               采用先进的AI压缩算法，在保持最佳画质的同时，智能优化文件大小，
               <br />
               为您的存储空间释放更多可能。
@@ -294,7 +294,7 @@ export default function CompressPage() {
 
           {/* 压缩预设 */}
           <div className="mb-12">
-            <h2 className="text-3xl font-bold text-white mb-8 text-center">压缩预设</h2>
+            <h2 className="text-2xl md:text-3xl font-bold text-white mb-8 text-center">压缩预设</h2>
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
               {compressionPresets.map((preset) => (
                 <button
@@ -306,13 +306,13 @@ export default function CompressPage() {
                       : 'border-gray-600 hover:border-gray-500 bg-gray-900/30'
                   }`}
                 >
-                  <div className={`w-12 h-12 bg-gradient-to-br ${preset.color} rounded-xl flex items-center justify-center mx-auto mb-4 text-xl`}>
+                  <div className={`w-10 h-10 bg-gradient-to-br ${preset.color} rounded-xl flex items-center justify-center mx-auto mb-3 text-lg`}>
                     🎯
                   </div>
-                  <h3 className="text-lg font-bold text-white mb-2">{preset.name}</h3>
-                  <p className="text-sm text-gray-400 mb-3">{preset.description}</p>
+                  <h3 className="text-base md:text-lg font-bold text-white mb-2">{preset.name}</h3>
+                  <p className="text-xs md:text-sm text-gray-400 mb-3">{preset.description}</p>
                   <div className="text-center">
-                    <span className="text-2xl font-bold text-cyan-400">{preset.quality}%</span>
+                    <span className="text-xl md:text-2xl font-bold text-cyan-400">{preset.quality}%</span>
                   </div>
                 </button>
               ))}
@@ -324,7 +324,7 @@ export default function CompressPage() {
             {/* 上传区域 */}
             <div className="space-y-8">
               <div className="bg-gradient-to-br from-gray-900/50 to-gray-800/30 rounded-3xl p-8 border border-white/10 backdrop-blur-sm">
-                <h2 className="text-3xl font-bold text-white mb-8 flex items-center space-x-4">
+                <h2 className="text-xl md:text-2xl font-bold text-white mb-8 flex items-center space-x-4">
                   <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-xl flex items-center justify-center text-xl">
                     📁
                   </div>
@@ -353,7 +353,7 @@ export default function CompressPage() {
                         📄
                       </div>
                       <div>
-                        <p className="text-lg font-semibold text-white mb-2">
+                        <p className="text-base md:text-lg font-semibold text-white mb-2">
                           拖拽图片到此处
                         </p>
                         <p className="text-gray-400 mb-4">或点击选择文件</p>
@@ -375,7 +375,7 @@ export default function CompressPage() {
                 
                 <button
                   onClick={() => fileInputRef.current?.click()}
-                  className="w-full mt-6 px-6 py-3 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-xl font-semibold hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-300"
+                  className="w-full mt-6 px-6 py-3 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-xl font-semibold text-sm md:text-base hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-300"
                 >
                   选择图片文件
                 </button>
@@ -383,7 +383,7 @@ export default function CompressPage() {
 
               {/* 压缩设置 */}
               <div className="bg-gradient-to-br from-gray-900/50 to-gray-800/30 rounded-3xl p-8 border border-white/10 backdrop-blur-sm">
-                <h3 className="text-2xl font-bold text-white mb-8">压缩设置</h3>
+                <h3 className="text-xl md:text-2xl font-bold text-white mb-8">压缩设置</h3>
                 
                 <div className="space-y-6">
                   <div>
@@ -470,7 +470,7 @@ export default function CompressPage() {
                   {originalSize > 0 && (
                     <div className="bg-gradient-to-r from-green-500/20 to-cyan-500/20 border border-green-500/30 rounded-xl p-4">
                       <p className="text-sm text-gray-300 mb-1">节省空间</p>
-                      <p className="text-2xl font-bold text-green-400">{compressionRatio}%</p>
+                      <p className="text-xl md:text-2xl font-bold text-green-400">{compressionRatio}%</p>
                     </div>
                   )}
                 </div>
@@ -480,7 +480,7 @@ export default function CompressPage() {
             {/* 结果区域 */}
             <div className="space-y-8">
               <div className="bg-gradient-to-br from-gray-900/50 to-gray-800/30 rounded-3xl p-8 border border-white/10 backdrop-blur-sm">
-                <h2 className="text-3xl font-bold text-white mb-8 flex items-center space-x-4">
+                <h2 className="text-xl md:text-2xl font-bold text-white mb-8 flex items-center space-x-4">
                   <div className="w-12 h-12 bg-gradient-to-br from-green-500 to-emerald-500 rounded-xl flex items-center justify-center text-xl">
                     ⚡
                   </div>
@@ -553,18 +553,18 @@ export default function CompressPage() {
                   {/* 压缩统计 */}
                   {compressedImage && (
                     <div className="bg-gray-800/50 rounded-xl p-4 border border-gray-700">
-                      <h4 className="text-lg font-semibold text-white mb-3">压缩统计</h4>
+                      <h4 className="text-base md:text-lg font-semibold text-white mb-3">压缩统计</h4>
                       <div className="grid grid-cols-3 gap-4 text-center">
                         <div>
-                          <p className="text-2xl font-bold text-red-400">-{compressionRatio}%</p>
+                          <p className="text-lg md:text-2xl font-bold text-red-400">-{compressionRatio}%</p>
                           <p className="text-xs text-gray-400">大小减少</p>
                         </div>
                         <div>
-                          <p className="text-2xl font-bold text-blue-400">{compressionLevel}%</p>
+                          <p className="text-lg md:text-2xl font-bold text-blue-400">{compressionLevel}%</p>
                           <p className="text-xs text-gray-400">压缩质量</p>
                         </div>
                         <div>
-                          <p className="text-2xl font-bold text-purple-400">{compressionFormat.toUpperCase()}</p>
+                          <p className="text-lg md:text-2xl font-bold text-purple-400">{compressionFormat.toUpperCase()}</p>
                           <p className="text-xs text-gray-400">输出格式</p>
                         </div>
                       </div>
@@ -576,7 +576,7 @@ export default function CompressPage() {
                   <div className="space-y-4">
                     <button
                       onClick={handleCompress}
-                      className="w-full px-6 py-3 bg-gradient-to-r from-green-500 to-emerald-500 rounded-xl font-semibold hover:shadow-lg hover:shadow-green-500/25 transition-all duration-300"
+                      className="w-full px-6 py-3 bg-gradient-to-r from-green-500 to-emerald-500 rounded-xl font-semibold text-sm md:text-base hover:shadow-lg hover:shadow-green-500/25 transition-all duration-300"
                     >
                       开始AI压缩
                     </button>
@@ -584,7 +584,7 @@ export default function CompressPage() {
                     {compressedImage && (
                       <button
                         onClick={handleSaveImage}
-                        className="w-full px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-500 rounded-xl font-semibold hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-300 flex items-center justify-center space-x-2"
+                        className="w-full px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-500 rounded-xl font-semibold text-sm md:text-base hover:shadow-lg hover:shadow-blue-500/25 transition-all duration-300 flex items-center justify-center space-x-2"
                       >
                         <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
@@ -601,12 +601,12 @@ export default function CompressPage() {
           {/* 技术优势 */}
           <div className="bg-gradient-to-br from-gray-900/50 to-gray-800/30 rounded-3xl p-12 border border-white/10 backdrop-blur-sm">
             <div className="text-center mb-12">
-              <h2 className="text-5xl md:text-6xl font-black mb-6">
+              <h2 className="text-3xl md:text-4xl font-black mb-6">
                 <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
                   技术优势
                 </span>
               </h2>
-              <p className="text-2xl text-gray-300">
+              <p className="text-lg md:text-xl text-gray-300">
                 基于深度学习的智能压缩算法，为您提供最佳的压缩体验
               </p>
             </div>
@@ -616,8 +616,8 @@ export default function CompressPage() {
                 <div className="w-16 h-16 bg-gradient-to-br from-blue-500 to-cyan-500 rounded-2xl flex items-center justify-center mx-auto mb-6 text-2xl group-hover:scale-110 transition-transform duration-300">
                   🧠
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-4">AI智能算法</h3>
-                <p className="text-gray-300 leading-relaxed text-lg">
+                <h3 className="text-lg md:text-xl font-bold text-white mb-4">AI智能算法</h3>
+                <p className="text-gray-300 leading-relaxed text-base md:text-lg">
                   基于深度学习的图像分析，自动识别最佳压缩参数，确保画质与文件大小的完美平衡
                 </p>
               </div>
